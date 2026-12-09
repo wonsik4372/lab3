@@ -1,0 +1,18 @@
+/* style.css */
+button {
+    /* 입력하지 않으면 노란색 백그라운드로 보이지 않음 */
+    background-image: none;
+}
+button.button1 {
+    color: magenta;
+}
+button.button1:hover {
+    transition: 500ms;
+    color: magenta;
+    background-color: yellow;
+}
+entry.entry1 {
+    background: linear-gradient(to right, #f00, #0f0);
+    color: blue;
+    font-weight: bold;
+}
