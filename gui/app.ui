@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- app.ui - 강의자료 13-1장 p.82 Cambalache 로 만든 UI 파일 (submenu 태그 중복 오타만 수정) -->
+<interface>
+  <requires lib="gio" version="2.0"/>
+  <requires lib="gtk" version="4.12"/>
+  <object class="GtkApplicationWindow" id="window1">
+    <property name="title">GTK4 UiTest</property>
+    <property name="default-width">260</property>
+    <child>
+      <object class="GtkBox">
+        <property name="orientation">vertical</property>
+        <child>
+          <object class="GtkPopoverMenuBar" id="menubar1">
+            <property name="menu-model">main_menu</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="label1">
+            <property name="label">Label</property>
+            <property name="vexpand">true</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkButton" id="button1">
+            <property name="label">Button</property>
+            <signal name="clicked" handler="on_button1_clicked" swapped="False" object="label1"/>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+  <menu id="main_menu">
+    <submenu>
+      <attribute name="label">파일</attribute>
+      <item>
+        <attribute name="action">app.new</attribute>
+        <attribute name="label">새로만들기</attribute>
+      </item>
+      <item>
+        <attribute name="action">app.quit</attribute>
+        <attribute name="label">종료</attribute>
+      </item>
+    </submenu>
+    <submenu>
+      <attribute name="label">편집</attribute>
+      <item>
+        <attribute name="action">app.copy</attribute>
+        <attribute name="label">복사</attribute>
+      </item>
+    </submenu>
+  </menu>
+</interface>
