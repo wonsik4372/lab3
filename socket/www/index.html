@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>Lab3 Web Server</title></head>
+<body>
+<h1>Lab3 간단한 웹 서버</h1>
+<p>소켓으로 직접 구현한 HTTP 서버입니다.</p>
+ 
+<h2>GET 폼 (QUERY_STRING 으로 전달)</h2>
+<form action="/cgi-bin/form.cgi" method="get">
+  이름 <input name="name"> 학과 <input name="dept">
+  <button type="submit">GET 전송</button>
+</form>
+ 
+<h2>POST 폼 (본문으로 전달, application/x-www-form-urlencoded)</h2>
+<form action="/cgi-bin/form.cgi" method="post">
+  이름 <input name="name"> 메시지 <input name="msg">
+  <button type="submit">POST 전송</button>
+</form>
+ 
+<h2>쉘 스크립트 CGI</h2>
+<p><a href="/cgi-bin/env.sh?x=1&amp;y=2">/cgi-bin/env.sh</a> - CGI 환경변수 출력</p>
+</body>
+</html>
